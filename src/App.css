@@ -1,0 +1,63 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.App-header {
+  background-color: #000000;
+  padding: 20px;
+  color: rgb(255, 251, 0);
+}
+
+.showcase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.showcase-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #f9f9f9ea;
+}
+
+.showcase-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.showcase-card video {
+  border-radius: 4px;
+}
+
+.spacer {
+  height: 50px; /* Adjust this value for more/less dead space */
+}
+
+.honorable-mention {
+  background-color: #e0e0e0; /* Light gray background for banner feel; customize as needed */
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid #eeff00; /* Optional separator line */
+}
+
+.banner-image {
+  width: 100%;
+  max-width: 400px; /* Prevents it from being too wide on large screens */
+  height: 900px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.discord-section {
+  text-align: center;
+  padding: 20px;
+}
+
+.discord-logo {
+  width: 100px; /* Adjust size as needed */
+  height: auto;
+  cursor: pointer; /* Makes it look clickable */
+}
